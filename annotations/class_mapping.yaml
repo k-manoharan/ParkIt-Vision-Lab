@@ -1,0 +1,9 @@
+nc: 7
+names:
+  0: car
+  1: motorcycle
+  2: scooter
+  3: auto-rickshaw
+  4: bus
+  5: van
+  6: truck

@@ -1,0 +1,36 @@
+{
+  "total_images": 973,
+  "unique_images_sha256": 973,
+  "exact_duplicate_files": 0,
+  "similar_image_pairs_dhash": 368,
+  "corrupted_images": 0,
+  "small_dimension_images": 2,
+  "unsupported_format_images": 0,
+  "count_per_source": {
+    "Real Images": 294,
+    "REC Parking Photos": 617,
+    "Synthetic Images": 62
+  },
+  "format_distribution": {
+    ".jpg": 916,
+    ".png": 55,
+    ".jpeg": 2
+  },
+  "top_resolutions": {
+    "4096x3072": 606,
+    "1280x960": 147,
+    "1280x1707": 30,
+    "1280x853": 23,
+    "1280x720": 15,
+    "1280x851": 10,
+    "3072x4096": 9,
+    "1280x850": 6,
+    "1024x768": 5,
+    "1280x576": 4,
+    "1280x722": 4,
+    "1280x964": 3,
+    "1280x719": 3,
+    "1280x2276": 3,
+    "1280x855": 2
+  }
+}

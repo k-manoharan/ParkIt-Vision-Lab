@@ -1,0 +1,14 @@
+path: C:/Users/manoh/Downloads/Parkit Model/ParkIt-Vision-Lab/dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 7
+names:
+  0: car
+  1: motorcycle
+  2: scooter
+  3: auto-rickshaw
+  4: bus
+  5: van
+  6: truck

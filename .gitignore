@@ -1,0 +1,9 @@
+dataset.zip
+dataset/images/
+dataset/labels/
+.ultralytics/
+__pycache__/
+*.pyc
+training/
+contact_sheets/
+annotations/ai_predictions/

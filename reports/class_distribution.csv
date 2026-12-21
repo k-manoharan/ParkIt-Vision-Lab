@@ -1,0 +1,8 @@
+class_id,class_name,box_count,image_count
+0,car,5773,746
+1,motorcycle,2527,270
+2,scooter,11,4
+3,auto-rickshaw,3,3
+4,bus,169,102
+5,van,6,4
+6,truck,342,237
